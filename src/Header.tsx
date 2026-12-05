@@ -37,7 +37,7 @@ export default function Header() {
                         </div>
                         <div className="w-full h-[300px] border border-white/20 relative p-6 shadow-xl">
                             <img src="/assets/cyberops-associate.png" className="w-30 absolute top-24 left-5 rotate-9"/>
-                            <img src="/assets/microsoft-office-specialist-excel-associate-office-2019.png" className="w-30 absolute top-8 right-5"/>
+                            <img src="/assets/it-specialist-javascript.1.png" className="w-35 absolute top-2 right-3"/>
                         </div>
                     </a>
                 </div>
